@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>آزمون هواپیمایی</title>
+  <style>
+    body{font-family:Tahoma,system-ui,sans-serif;background:#f3f4f6;color:#111;margin:0;padding:20px}
+    h1{margin:0 0 16px}
+    .card{background:#fff;padding:16px;border-radius:12px;margin-bottom:16px;box-shadow:0 2px 8px rgba(0,0,0,.08);border:1px solid #e5e7eb}
+    .q-title{font-weight:bold;margin-bottom:10px}
+    .imgbox{margin:10px 0}
+    .imgbox img{width:100%;height:auto;object-fit:contain;border-radius:10px}
+    .options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .option{background:#e5e7eb;padding:10px;border-radius:10px;cursor:pointer;text-align:center;border:1px solid #d1d5db;transition:.15s}
+    .option:hover{background:#dbeafe}
+    .option input{display:none}
+    .option.active{background:#2563eb;color:#fff;border-color:#2563eb}
+    input[type="text"]{width:100%;padding:10px;border-radius:10px;border:1px solid #d1d5db;background:#f9fafb;color:#111;outline:none}
+    input[type="text"]:focus{border-color:#2563eb;background:#fff}
+    .btn{padding:10px 14px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+    .btn.primary{background:#2563eb;color:#fff}
+    .btn.secondary{background:#9ca3af;color:#111}
+    .actions{display:flex;gap:10px;margin-top:10px}
+    .result{margin-top:14px;padding:12px;background:#f9fafb;border-radius:10px;border:1px solid #e5e7eb;display:none}
+    .ok{color:#16a34a} .bad{color:#dc2626}
+    @media(max-width:640px){.options{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <h1>آزمون ساده هواپیمایی</h1>
+
+  <!-- سوال‌ها -->
+  <div class="card" id="q1">
+    <div class="q-title">سوال ۱: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q1_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <div class="options">
+      <label class="option"><input type="radio" name="q1" value="Boeing">بوئینگ</label>
+      <label class="option"><input type="radio" name="q1" value="Airbus">ایرباس</label>
+    </div>
+  </div>
+
+  <div class="card" id="q2">
+    <div class="q-title">سوال ۲: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q2_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <input type="text" placeholder="پاسخ خود را بنویسید (بوئینگ / ایرباس)"/>
+  </div>
+
+  <div class="card" id="q3">
+    <div class="q-title">سوال ۳: این لوگو متعلق به کدام ایرلاین است؟</div>
+    <div class="imgbox"><img src="images/q3_logo.png" alt="لوگوی ایرلاین"></div>
+    <div class="options">
+      <label class="option"><input type="radio" name="q3" value="Mahan">ماهان</label>
+      <label class="option"><input type="radio" name="q3" value="Meraj">معراج</label>
+      <label class="option"><input type="radio" name="q3" value="Lufthansa">Lufthansa</label>
+      <label class="option"><input type="radio" name="q3" value="KLM">KLM</label>
+    </div>
+  </div>
+
+  <div class="card" id="q4">
+    <div class="q-title">سوال ۴: این لوگو متعلق به کدام ایرلاین است؟</div>
+    <div class="imgbox"><img src="images/q4_logo.png" alt="لوگوی ایرلاین"></div>
+    <div class="options">
+      <label class="option"><input type="radio" name="q4" value="Mahan">ماهان</label>
+      <label class="option"><input type="radio" name="q4" value="Meraj">معراج</label>
+    </div>
+  </div>
+
+  <div class="card" id="q5">
+    <div class="q-title">سوال ۵: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q5_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <div class="options">
+      <label class="option"><input type="radio" name="q5" value="Boeing">بوئینگ</label>
+      <label class="option"><input type="radio" name="q5" value="Airbus">ایرباس</label>
+    </div>
+  </div>
+
+  <div class="card" id="q6">
+    <div class="q-title">سوال ۶: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q6_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <input type="text" placeholder="پاسخ خود را بنویسید (بوئینگ / ایرباس)"/>
+  </div>
+
+  <div class="card" id="q7">
+    <div class="q-title">سوال ۷: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q7_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <input type="text" placeholder="پاسخ خود را بنویسید (بوئینگ / ایرباس)"/>
+  </div>
+
+  <div class="card" id="q8">
+    <div class="q-title">سوال ۸: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q8_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <div class="options">
+      <label class="option"><input type="radio" name="q8" value="Boeing">بوئینگ</label>
+      <label class="option"><input type="radio" name="q8" value="Airbus">ایرباس</label>
+    </div>
+  </div>
+
+  <div class="card" id="q9">
+    <div class="q-title">سوال ۹: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q9_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <input type="text" placeholder="پاسخ خود را بنویسید (بوئینگ / ایرباس)"/>
+  </div>
+
+  <div class="card" id="q10">
+    <div class="q-title">سوال ۱۰: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q10_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <div class="options">
+      <label class="option"><input type="radio" name="q10" value="Boeing">بوئینگ</label>
+      <label class="option"><input type="radio" name="q10" value="Airbus">ایرباس</label>
+    </div>
+  </div>
+
+  <div class="card" id="q11">
+    <div class="q-title">سوال ۱۱: این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q11_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <input type="text" placeholder="پاسخ خود را بنویسید (بوئینگ / ایرباس)"/>
+  </div>
+
+  <div class="card" id="q12">
+    <div class="q-title">سوال ۱۲ (امتیازی): این هواپیما بوئینگ هست یا ایرباس؟</div>
+    <div class="imgbox"><img src="images/q12_aircraft.jpg" alt="تصویر هواپیما"></div>
+    <input type="text" placeholder="پاسخ خود را بنویسید (ایرباس)"/>
+  </div>
+
+  <div class="actions">
+    <button class="btn secondary" id="resetBtn">پاک کردن پاسخ‌ها</button>
+    <button class="btn primary" id="submitBtn">ارسال و نمایش نتیجه</button>
+  </div>
+  <div class="result" id="resultBox"></div>
+
+<script>
+  // پاسخ‌های درست — ترتیب نهایی که خودت تایید کردی
+  const ANSWERS = {
+    q1:"Boeing",
+    q2:"Airbus",
+    q3:"Lufthansa",
+    q4:"Mahan",
+    q5:"Boeing",
+    q6:"Boeing",
+    q7:"Airbus",
+    q8:"Boeing",
+    q9:"Airbus",
+    q10:"Boeing",
+    q11:"Airbus",
+    q12:"Airbus" // امتیازی دو برابر
+  };
+
+  // پذیرش املای رایج
+  const ACCEPT = {
+    Boeing:["boeing","بوئینگ","بوينگ","بویینگ","بوینک","boing","boieng"],
+    Airbus:["airbus","ایرباس","ايرباس","ایر باس","ایربا","air bus"],
+    Lufthansa:["lufthansa","لوفتانزا","لوفتهانزا"],
+    Mahan:["mahan","ماهان"],
+    Meraj:["meraj","معراج"]
+  };
+
+  // نرمال‌سازی برای مقایسه منعطف
+  function normalize(str){
+    return (str||"")
+      .toLowerCase()
+      .replace(/\s+/g,'')
+      .replace(/ي/g,'ی').replace(/ك/g,'ک');
+  }
+
+  // فعال‌سازی استایل گزینه‌های انتخاب‌شده
+  document.querySelectorAll('.options').forEach(group=>{
+    group.addEventListener('click',e=>{
+      const label=e.target.closest('.option'); if(!label) return;
+      const input=label.querySelector('input'); if(!input) return;
+      input.checked=true;
+      group.querySelectorAll('.option').forEach(o=>o.classList.remove('active'));
+      label.classList.add('active');
+    });
+  });
+
+  const resultBox=document.getElementById('resultBox');
+
+  // محاسبه و نمایش نتیجه
+  document.getElementById('submitBtn').addEventListener('click',()=>{
+    let score=0;
+    const feedback=[];
+
+    function checkRadio(name, correct, nLabel){
+      const sel=document.querySelector(`input[name="${name}"]:checked`);
+      if(!sel){ feedback.push(`سوال ${nLabel}: بدون پاسخ.`); return; }
+      if(sel.value===correct){ score++; feedback.push(`سوال ${nLabel}: درست.`); }
+      else { feedback.push(`سوال ${nLabel}: نادرست — پاسخ درست: ${correct}.`); }
+    }
+
+    function checkText(qid, correct, nLabel){
+      const input=document.querySelector(`#${qid} input[type="text"]`);
+      const val=input ? input.value.trim() : "";
+      if(!val){ feedback.push(`سوال ${nLabel}: بدون پاسخ.`); return; }
+      const n=normalize(val);
+      const pool=(ACCEPT[correct]||[correct.toLowerCase()]);
+      const ok=pool.some(p=>normalize(p)===n);
+      if(ok){ score++; feedback.push(`سوال ${nLabel}: درست.`); }
+      else { feedback.push(`سوال ${nLabel}: نادرست — پاسخ درست: ${correct}.`); }
+    }
+
+    // q1..q11
+    checkRadio("q1", ANSWERS.q1, 1);
+    checkText("q2", "Airbus", 2);
+    checkRadio("q3", ANSWERS.q3, 3);
+    checkRadio("q4", ANSWERS.q4, 4);
+    checkRadio("q5", ANSWERS.q5, 5);
+    checkText("q6", "Boeing", 6);
+    checkText("q7", "Airbus", 7);
+    checkRadio("q8", ANSWERS.q8, 8);
+    checkText("q9", "Airbus", 9);
+    checkRadio("q10", ANSWERS.q10, 10);
+    checkText("q11", "Airbus", 11);
+
+    // q12 امتیازی دو برابر
+    const inp12=document.querySelector('#q12 input[type="text"]');
+    const val12=inp12 ? inp12.value.trim() : "";
+    if(!val12){ feedback.push("سوال ۱۲ (امتیازی): بدون پاسخ."); }
+    else{
+      const n12=normalize(val12);
+      const ok12=(ACCEPT["Airbus"]||["airbus"]).some(p=>normalize(p)===n12);
+      if(ok12){ score+=2; feedback.push("سوال ۱۲ (امتیازی): درست (+۲)."); }
+      else { feedback.push("سوال ۱۲ (امتیازی): نادرست — پاسخ درست: Airbus."); }
+    }
+
+    resultBox.style.display='block';
+    resultBox.innerHTML = `
+      <div><strong>امتیاز:</strong> ${score} از 13</div>
+      <ul style="margin:8px 0 0; padding-inline-start:18px;">
+        ${feedback.map(f=>`<li>${f}</li>`).join('')}
+      </ul>
+    `;
+    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+  });
+
+  // ریست کردن
+  document.getElementById('resetBtn').addEventListener('click',()=>{
+    document.querySelectorAll('input[type="radio"]').forEach(i=>{
+      i.checked=false; i.closest('.option')?.classList.remove('active');
+    });
+    document.querySelectorAll('input[type="text"]').forEach(i=>i.value="");
+    resultBox.style.display='none';
+    resultBox.innerHTML='';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+</body>
+</html>
